@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dify 工作流入口</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f6f7f9;
+        --panel: #ffffff;
+        --text: #172033;
+        --muted: #697386;
+        --line: #dde3eb;
+        --blue: #2563eb;
+        --green: #098658;
+        --amber: #b45309;
+        --shadow: 0 20px 60px rgba(23, 32, 51, 0.12);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+        margin: 0;
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei",
+          "PingFang SC", sans-serif;
+        background:
+          linear-gradient(180deg, rgba(37, 99, 235, 0.08), transparent 38%),
+          var(--bg);
+        color: var(--text);
+      }
+
+      main {
+        width: min(100%, 760px);
+        margin: 0 auto;
+        padding: 44px 18px 28px;
+      }
+
+      .hero {
+        margin-bottom: 24px;
+      }
+
+      .eyebrow {
+        margin: 0 0 10px;
+        color: var(--blue);
+        font-size: 14px;
+        font-weight: 700;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(30px, 8vw, 52px);
+        line-height: 1.08;
+        letter-spacing: 0;
+      }
+
+      .intro {
+        max-width: 620px;
+        margin: 16px 0 0;
+        color: var(--muted);
+        font-size: 17px;
+        line-height: 1.65;
+      }
+
+      .workflow-list {
+        display: grid;
+        gap: 14px;
+      }
+
+      .workflow {
+        display: grid;
+        grid-template-columns: 46px 1fr 28px;
+        align-items: center;
+        gap: 14px;
+        min-height: 96px;
+        padding: 18px;
+        color: inherit;
+        text-decoration: none;
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        box-shadow: var(--shadow);
+        transition:
+          transform 160ms ease,
+          border-color 160ms ease,
+          box-shadow 160ms ease;
+      }
+
+      .workflow:focus-visible {
+        outline: 3px solid rgba(37, 99, 235, 0.35);
+        outline-offset: 3px;
+      }
+
+      .workflow:hover {
+        transform: translateY(-2px);
+        border-color: rgba(37, 99, 235, 0.35);
+        box-shadow: 0 24px 70px rgba(23, 32, 51, 0.16);
+      }
+
+      .icon {
+        display: grid;
+        width: 46px;
+        height: 46px;
+        place-items: center;
+        border-radius: 8px;
+        color: #ffffff;
+        font-size: 22px;
+        font-weight: 800;
+      }
+
+      .workflow:nth-child(1) .icon {
+        background: var(--blue);
+      }
+
+      .workflow:nth-child(2) .icon {
+        background: var(--green);
+      }
+
+      .workflow:nth-child(3) .icon {
+        background: var(--amber);
+      }
+
+      .content strong {
+        display: block;
+        margin-bottom: 6px;
+        font-size: 19px;
+      }
+
+      .content span {
+        display: block;
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.45;
+      }
+
+      .arrow {
+        color: var(--muted);
+        font-size: 26px;
+        line-height: 1;
+      }
+
+      footer {
+        margin-top: 24px;
+        color: var(--muted);
+        font-size: 13px;
+        text-align: center;
+      }
+
+      @media (max-width: 520px) {
+        main {
+          padding-top: 34px;
+        }
+
+        .workflow {
+          grid-template-columns: 42px 1fr 22px;
+          min-height: 88px;
+          padding: 15px;
+        }
+
+        .icon {
+          width: 42px;
+          height: 42px;
+          font-size: 20px;
+        }
+
+        .content strong {
+          font-size: 17px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <p class="eyebrow">DIFY WORKFLOWS</p>
+        <h1 id="page-title">请选择要使用的工作流</h1>
+        <p class="intro">
+          扫码进入后，点击对应入口即可打开 Dify 工作流。建议使用手机浏览器或微信内置浏览器访问。
+        </p>
+      </section>
+
+      <nav class="workflow-list" aria-label="Dify 工作流入口">
+        <a
+          class="workflow"
+          href="https://udify.app/workflow/z8higukvsai7hIZr"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="icon" aria-hidden="true">1</span>
+          <span class="content">
+            <strong>竞赛速览</strong>
+            <span>快速查看竞赛相关信息与重点内容。</span>
+          </span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+
+        <a
+          class="workflow"
+          href="https://udify.app/workflow/4ImczrsAKdzmErEX"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="icon" aria-hidden="true">2</span>
+          <span class="content">
+            <strong>Dify 使用</strong>
+            <span>获取 Dify 使用相关的说明、建议或操作帮助。</span>
+          </span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+
+        <a
+          class="workflow"
+          href="https://udify.app/workflow/wOan6YhFkm0V7AZY"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="icon" aria-hidden="true">3</span>
+          <span class="content">
+            <strong>文件解析</strong>
+            <span>进入文件解析工作流，处理上传或输入的文件内容。</span>
+          </span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+      </nav>
+
+      <footer>请根据当前任务选择入口</footer>
+    </main>
+  </body>
+</html>
